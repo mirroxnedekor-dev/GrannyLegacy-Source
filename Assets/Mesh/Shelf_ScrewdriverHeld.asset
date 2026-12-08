@@ -1,0 +1,167 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!43 &4300000
+Mesh:
+  serializedVersion: 11
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Shelf_ScrewdriverHeld
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 36
+    topology: 0
+    baseVertex: 0
+    firstVertex: 0
+    vertexCount: 24
+    localAABB:
+      m_Center: {x: -1.7881393E-07, y: 0, z: 1.4901161E-07}
+      m_Extent: {x: 1.3411303, y: 0.054704588, z: 0.37569687}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes:
+  m_RootBoneNameHash: 0
+  m_BonesAABB: []
+  m_VariableBoneCountWeights:
+    m_Data:
+  m_MeshCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexFormat: 0
+  m_IndexBuffer: 000001000200030002000100040005000600070006000500080009000a000b000a0009000c000d000e000f000e000d00100011001200130012001100140015001600170016001500
+  m_VertexData:
+    serializedVersion: 3
+    m_VertexCount: 24
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 24
+      format: 0
+      dimension: 4
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 40
+      format: 0
+      dimension: 2
+    - stream: 0
+      offset: 48
+      format: 0
+      dimension: 2
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    m_DataSize: 1344
+    _typelessdata: 26aaab3feb11603d525bc0be0000000000000000000080bf0000803f0000000000000000000080bf00a0783f00e01f3f14d7a33c1b50233f26aaab3feb1160bd525bc0be0000000000000000000080bf0000803f0000000000000000000080bf00a0783f0040c03e0bd7a33cb745193f29aaabbfeb11603d525bc0be0000000000000000000080bf0000803f0000000000000000000080bf00c0eb3c00e01f3f17467b3f1b50233f29aaabbfeb1160bd525bc0be0000000000000000000080bf0000803f0000000000000000000080bf00c0eb3c0040c03e16467b3fb745193f26aaab3feb11603d525bc0be000000000000803f00000000000080bf0000000000000000000080bf00c0eb3c00e07f3facd8a33c6c649e3e29aaabbfeb11603d525bc0be000000000000803f00000000000080bf000000001b920fb4000080bf00a0783f00e07f3f1a467b3f6c649e3e26aaab3feb11603d5c5bc03e000000000000803f00000000000080bf000000001b920fb4000080bf00c0eb3c0040033a0bd7a33cff26143f29aaabbfeb11603d5c5bc03e000000000000803f00000000000080bf000000001a928fb4000080bf00a0783f0000033a0d467b3fff26143f26aaab3feb11603d5c5bc03e0000803f000000000000000000000000000000000000803f000080bf00e07f3f00e01f3f0fd7a33c70cb503f26aaab3feb1160bd5c5bc03e0000803f000000000000000000000000000000000000803f000080bf00e07f3f0040c03e0bd7a33c0cc1463f26aaab3feb11603d525bc0be0000803f000000000000000000000000000000000000803f000080bf0000033a00e01f3f0227943e70cb503f26aaab3feb1160bd525bc0be0000803f000000000000000000000000000000000000803f000080bf0000033a0040c03e0227943e0cc1463f26aaab3feb1160bd525bc0be00000000000080bf000000000000803f0000000000000000000080bf00a0783f00e07f3f1a467b3f0bd7a33c26aaab3feb1160bd5c5bc03e00000000000080bf000000000000803f000000001b920f34000080bf00a0783f0040033a1b467b3ffb26943e29aaabbfeb1160bd525bc0be00000000000080bf000000000000803f000000001b920f34000080bf00c0eb3c00e07f3f0bd7a33c0bd7a33c29aaabbfeb1160bd5c5bc03e00000000000080bf000000000000803f000000001a928f34000080bf00c0eb3c0000033a2cd7a33cfb26943e29aaabbfeb1160bd5c5bc03e000080bf00000000000000000000000000000000000080bf000080bf0000033a0040c03e0227943ef097373f29aaabbfeb11603d5c5bc03e000080bf00000000000000000000000000000000000080bf000080bf0000033a00e01f3f0227943e54a2413f29aaabbfeb1160bd525bc0be000080bf00000000000000000000000000000000000080bf000080bf00e07f3f0040c03e0bd7a33cf097373f29aaabbfeb11603d525bc0be000080bf00000000000000000000000000000000000080bf000080bf00e07f3f00e01f3f0fd7a33c54a2413f29aaabbfeb11603d5c5bc03e00000000000000000000803f000080bf0000000000000000000080bf00a0783f00e01f3f14d7a33c3779323f29aaabbfeb1160bd5c5bc03e00000000000000000000803f000080bf0000000000000000000080bf00a0783f0040c03e0bd7a33cd46e283f26aaab3feb11603d5c5bc03e00000000000000000000803f000080bf0000000000000000000080bf00c0eb3c00e01f3f17467b3f3779323f26aaab3feb1160bd5c5bc03e00000000000000000000803f000080bf0000000000000000000080bf00c0eb3c0040c03e16467b3fd46e283f
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_FloatColors:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_UVInfo: 0
+  m_LocalAABB:
+    m_Center: {x: -1.7881393E-07, y: 0, z: 1.4901161E-07}
+    m_Extent: {x: 1.3411303, y: 0.054704588, z: 0.37569687}
+  m_MeshUsageFlags: 0
+  m_CookingOptions: 30
+  m_BakedConvexCollisionMesh:
+  m_BakedTriangleCollisionMesh:
+  m_MeshMetrics[0]: 2.140705
+  m_MeshMetrics[1]: 7.781601
+  m_MeshOptimizationFlags: -1
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path:

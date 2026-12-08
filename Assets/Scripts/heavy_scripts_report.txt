@@ -1,0 +1,255 @@
+Найдено скриптов с Update/LateUpdate/FixedUpdate/OnGUI: 126
+================================================================================
+
+  1. MainMenu.cs | Score: 11823 | Строк: 2172 | Методы: [Update] | if: 272 | циклы: 0
+     Тяжелые вызовы: GetComponent x13, PlayerPrefs x432
+  2. PickRay.cs | Score: 8172 | Строк: 2691 | Методы: [Update] | if: 342 | циклы: 0
+     Тяжелые вызовы: GameObject.Find x2, GetComponent x275, PlayerPrefs x13
+  3. Days.cs | Score: 5247 | Строк: 1269 | Методы: [Update] | if: 91 | циклы: 7
+     Тяжелые вызовы: GameObject.Find x8, GetComponent x102, PlayerPrefs x93
+  4. EnemyController.cs | Score: 3514 | Строк: 943 | Методы: [Update] | if: 62 | циклы: 5
+     Тяжелые вызовы: GetComponent x136, PlayerPrefs x16
+  5. Gameovers.cs | Score: 3132 | Строк: 440 | Методы: [Update] | if: 34 | циклы: 1
+     Тяжелые вызовы: GameObject.Find x6, GetComponent x113, PlayerPrefs x34
+  6. DoorRay.cs | Score: 3059 | Строк: 996 | Методы: [Update] | if: 156 | циклы: 0
+     Тяжелые вызовы: GameObject.Find x1, GetComponent x104
+  7. ObjectsManager.cs | Score: 2569 | Строк: 754 | Методы: [Update] | if: 50 | циклы: 37
+     Тяжелые вызовы: PlayerPrefs x74
+  8. AI_Granny.cs | Score: 2204 | Строк: 1270 | Методы: [FixedUpdate] | if: 133 | циклы: 2
+     Тяжелые вызовы: GetComponent x27, PlayerPrefs x6
+  9. AI_Grandpa.cs | Score: 2146 | Строк: 1231 | Методы: [FixedUpdate] | if: 130 | циклы: 2
+     Тяжелые вызовы: GetComponent x25, PlayerPrefs x7
+ 10. HandlePuzzles.cs | Score: 1925 | Строк: 762 | Методы: [Update] | if: 31 | циклы: 1
+     Тяжелые вызовы: GetComponent x51, PlayerPrefs x15
+ 11. PlayerStatus.cs | Score: 1158 | Строк: 584 | Методы: [Update] | if: 33 | циклы: 0
+     Тяжелые вызовы: GetComponent x9, PlayerPrefs x17
+ 12. GameJoltMenu.cs | Score: 1092 | Строк: 258 | Методы: [Update] | if: 43 | циклы: 4
+     Тяжелые вызовы: PlayerPrefs x34, Debug.Log x1
+ 13. GasExplosion.cs | Score: 982 | Строк: 146 | Методы: [Update] | if: 22 | циклы: 1
+     Тяжелые вызовы: GameObject.Find x8, GetComponent x32, Debug.Log x1
+ 14. Paused.cs | Score: 889 | Строк: 293 | Методы: [Update] | if: 32 | циклы: 2
+     Тяжелые вызовы: GetComponent x10, PlayerPrefs x17
+ 15. SpecialEffectsManager.cs | Score: 885 | Строк: 363 | Методы: [Update] | if: 29 | циклы: 21
+     Тяжелые вызовы: GetComponent x2, PlayerPrefs x15
+ 16. HalloweenColorGrade.cs | Score: 872 | Строк: 485 | Методы: [Update] | if: 19 | циклы: 2
+     Тяжелые вызовы: PlayerPrefs x16
+ 17. KeyBindManage.cs | Score: 784 | Строк: 305 | Методы: [Update] | if: 48 | циклы: 3
+     Тяжелые вызовы: PlayerPrefs x16
+ 18. Freezing.cs | Score: 722 | Строк: 138 | Методы: [Update] | if: 13 | циклы: 0
+     Тяжелые вызовы: GameObject.Find x4, GetComponent x27
+ 19. CribTrigger.cs | Score: 719 | Строк: 246 | Методы: [Update] | if: 21 | циклы: 3
+     Тяжелые вызовы: GetComponent x17, PlayerPrefs x7
+ 20. RagdollPL.cs | Score: 693 | Строк: 291 | Методы: [Update] | if: 34 | циклы: 1
+     Тяжелые вызовы: GameObject.Find x5, GetComponent x8
+ 21. AI_MomSpider.cs | Score: 687 | Строк: 471 | Методы: [Update] | if: 47 | циклы: 1
+     Тяжелые вызовы: GetComponent x2, PlayerPrefs x2
+ 22. Sauna.cs | Score: 632 | Строк: 137 | Методы: [Update] | if: 10 | циклы: 0
+     Тяжелые вызовы: GetComponent x31
+ 23. Lava.cs | Score: 615 | Строк: 273 | Методы: [Update] | if: 34 | циклы: 2
+     Тяжелые вызовы: GetComponent x14, PlayerPrefs x1
+ 24. AI_Slendrina.cs | Score: 593 | Строк: 375 | Методы: [Update] | if: 31 | циклы: 0
+     Тяжелые вызовы: GetComponent x7, PlayerPrefs x1
+ 25. BearTrapLogic.cs | Score: 587 | Строк: 157 | Методы: [Update] | if: 15 | циклы: 0
+     Тяжелые вызовы: GameObject.Find x4, GetComponent x15, PlayerPrefs x1
+ 26. HalloweenHats.cs | Score: 540 | Строк: 169 | Методы: [Update] | if: 17 | циклы: 0
+     Тяжелые вызовы: PlayerPrefs x16
+ 27. Halloween_Grandpa.cs | Score: 522 | Строк: 152 | Методы: [Update] | if: 15 | циклы: 9
+     Тяжелые вызовы: PlayerPrefs x14
+ 28. MagicalFreeze.cs | Score: 504 | Строк: 68 | Методы: [Update] | if: 12 | циклы: 0
+     Тяжелые вызовы: GameObject.Find x2, GetComponent x22
+ 29. Outline.cs | Score: 504 | Строк: 272 | Методы: [Update] | if: 14 | циклы: 8
+     Тяжелые вызовы: GetComponent x5, Resources.Load x2, LINQ x1
+ 30. MobileFPS.cs | Score: 502 | Строк: 320 | Методы: [Update] | if: 29 | циклы: 0
+     Тяжелые вызовы: GetComponent x1, PlayerPrefs x4
+ 31. DoorEnd.cs | Score: 500 | Строк: 179 | Методы: [Update] | if: 12 | циклы: 1
+     Тяжелые вызовы: PlayerPrefs x14
+ 32. BGManager.cs | Score: 483 | Строк: 237 | Методы: [Update] | if: 42 | циклы: 0
+     Тяжелые вызовы: PlayerPrefs x6
+ 33. ItemSpawn.cs | Score: 480 | Строк: 297 | Методы: [Update] | if: 56 | циклы: 0
+     Тяжелые вызовы: GetComponent x1
+ 34. R_Granny.cs | Score: 480 | Строк: 129 | Методы: [Update] | if: 12 | циклы: 1
+     Тяжелые вызовы: GameObject.Find x5, GetComponent x5, PlayerPrefs x3
+ 35. AtticSpider.cs | Score: 479 | Строк: 212 | Методы: [Update] | if: 19 | циклы: 0
+     Тяжелые вызовы: GetComponent x6, PlayerPrefs x6
+ 36. CarManager.cs | Score: 477 | Строк: 231 | Методы: [Update] | if: 22 | циклы: 0
+     Тяжелые вызовы: GetComponent x4, PlayerPrefs x6
+ 37. LittleFucker.cs | Score: 467 | Строк: 329 | Методы: [Update] | if: 31 | циклы: 1
+     Тяжелые вызовы: PlayerPrefs x2
+ 38. ShootLogic.cs | Score: 399 | Строк: 140 | Методы: [Update] | if: 13 | циклы: 0
+     Тяжелые вызовы: GetComponent x13, PlayerPrefs x1, Debug.Log x1
+ 39. FallingHolder.cs | Score: 397 | Строк: 179 | Методы: [Update] | if: 16 | циклы: 0
+     Тяжелые вызовы: GetComponent x6, PlayerPrefs x4
+ 40. Eyes_Grandpa.cs | Score: 391 | Строк: 176 | Методы: [FixedUpdate] | if: 25 | циклы: 0
+     Тяжелые вызовы: PlayerPrefs x7
+ 41. EasterEgg.cs | Score: 390 | Строк: 133 | Методы: [Update] | if: 9 | циклы: 0
+     Тяжелые вызовы: GetComponent x6, PlayerPrefs x7
+ 42. ScreenEffects.cs | Score: 377 | Строк: 237 | Методы: [Update] | if: 30 | циклы: 0
+     Тяжелые вызовы: GetComponent x2, PlayerPrefs x1
+ 43. ColorVarietyItems.cs | Score: 366 | Строк: 75 | Методы: [Update] | if: 12 | циклы: 0
+     Тяжелые вызовы: GetComponent x1, PlayerPrefs x12
+ 44. Eyes_Granny.cs | Score: 351 | Строк: 148 | Методы: [FixedUpdate] | if: 21 | циклы: 0
+     Тяжелые вызовы: PlayerPrefs x7
+ 45. SnowManAI.cs | Score: 336 | Строк: 131 | Методы: [Update] | if: 10 | циклы: 1
+     Тяжелые вызовы: GetComponent x2, PlayerPrefs x7
+ 46. Halloween_Granny.cs | Score: 318 | Строк: 117 | Методы: [Update] | if: 7 | циклы: 8
+     Тяжелые вызовы: PlayerPrefs x7
+ 47. FlashlightLogic.cs | Score: 309 | Строк: 146 | Методы: [Update] | if: 21 | циклы: 3
+     Тяжелые вызовы: GetComponent x3, PlayerPrefs x2
+ 48. AI_RobotEnemy.cs | Score: 308 | Строк: 186 | Методы: [Update] | if: 19 | циклы: 1
+     Тяжелые вызовы: GetComponent x4
+ 49. RobotShoot.cs | Score: 305 | Строк: 116 | Методы: [Update] | if: 8 | циклы: 0
+     Тяжелые вызовы: GetComponent x7, PlayerPrefs x3
+ 50. CoffinHide.cs | Score: 304 | Строк: 190 | Методы: [Update] | if: 23 | циклы: 0
+     Тяжелые вызовы: GetComponent x3
+ 51. HPA.cs | Score: 304 | Строк: 66 | Методы: [Update] | if: 6 | циклы: 0
+     Тяжелые вызовы: PlayerPrefs x11
+ 52. Pumpkin.cs | Score: 296 | Строк: 129 | Методы: [Update] | if: 9 | циклы: 1
+     Тяжелые вызовы: GetComponent x9
+ 53. Eyes_MomSpider.cs | Score: 275 | Строк: 110 | Методы: [FixedUpdate] | if: 15 | циклы: 0
+     Тяжелые вызовы: PlayerPrefs x6
+ 54. CrouchHolder.cs | Score: 273 | Строк: 188 | Методы: [Update] | if: 15 | циклы: 0
+     Тяжелые вызовы: PlayerPrefs x2
+ 55. TeddyHunt.cs | Score: 269 | Строк: 158 | Методы: [Update] | if: 17 | циклы: 0
+     Тяжелые вызовы: PlayerPrefs x3
+ 56. SpectralGranny.cs | Score: 268 | Строк: 155 | Методы: [Update] | if: 11 | циклы: 1
+     Тяжелые вызовы: GetComponent x5
+ 57. BedHide.cs | Score: 251 | Строк: 155 | Методы: [Update] | if: 17 | циклы: 0
+     Тяжелые вызовы: GetComponent x3
+ 58. FootStep.cs | Score: 240 | Строк: 127 | Методы: [Update] | if: 11 | циклы: 0
+     Тяжелые вызовы: PlayerPrefs x4
+ 59. RayRemoveTraps.cs | Score: 238 | Строк: 80 | Методы: [Update] | if: 6 | циклы: 0
+     Тяжелые вызовы: GetComponent x8, PlayerPrefs x1
+ 60. CarHide.cs | Score: 228 | Строк: 141 | Методы: [Update] | if: 14 | циклы: 0
+     Тяжелые вызовы: GetComponent x3
+ 61. WeightController.cs | Score: 224 | Строк: 170 | Методы: [Update] | if: 18 | циклы: 0
+     Тяжелые вызовы: нет
+ 62. RatEnemy.cs | Score: 223 | Строк: 124 | Методы: [Update] | if: 13 | циклы: 0
+     Тяжелые вызовы: GetComponent x4
+ 63. ChristmasTexturesSetup.cs | Score: 222 | Строк: 44 | Методы: [Update] | if: 6 | циклы: 0
+     Тяжелые вызовы: PlayerPrefs x8
+ 64. TranquilizerDropAll.cs | Score: 216 | Строк: 74 | Методы: [Update] | if: 9 | циклы: 1
+     Тяжелые вызовы: GetComponent x6, PlayerPrefs x1
+ 65. ToggleOn_CertainColor.cs | Score: 215 | Строк: 74 | Методы: [Update] | if: 12 | циклы: 0
+     Тяжелые вызовы: GetComponent x3, PlayerPrefs x3
+ 66. Menu_Seed.cs | Score: 208 | Строк: 73 | Методы: [Update] | if: 5 | циклы: 0
+     Тяжелые вызовы: PlayerPrefs x6
+ 67. PrisonCaptureTrigger.cs | Score: 202 | Строк: 70 | Методы: [Update] | if: 4 | циклы: 0
+     Тяжелые вызовы: GetComponent x8
+ 68. ShootingProcessGranny.cs | Score: 202 | Строк: 90 | Методы: [Update] | if: 4 | циклы: 0
+     Тяжелые вызовы: GetComponent x4, PlayerPrefs x2
+ 69. SkeletonBarf.cs | Score: 190 | Строк: 133 | Методы: [Update] | if: 9 | циклы: 0
+     Тяжелые вызовы: GetComponent x2
+ 70. R_Grandpa.cs | Score: 187 | Строк: 74 | Методы: [Update] | if: 6 | циклы: 1
+     Тяжелые вызовы: GameObject.Find x1, GetComponent x1, PlayerPrefs x2
+ 71. Halloween_GrannyR.cs | Score: 178 | Строк: 40 | Методы: [Update] | if: 6 | циклы: 0
+     Тяжелые вызовы: PlayerPrefs x6
+ 72. SunnyGrannyEnemy.cs | Score: 172 | Строк: 125 | Методы: [Update] | if: 14 | циклы: 1
+     Тяжелые вызовы: нет
+ 73. LeprechaunAI.cs | Score: 155 | Строк: 83 | Методы: [Update] | if: 4 | циклы: 0
+     Тяжелые вызовы: GetComponent x4
+ 74. TMPro\TMP_TextEventHandler.cs | Score: 155 | Строк: 155 | Методы: [LateUpdate] | if: 0 | циклы: 0
+     Тяжелые вызовы: нет
+ 75. CandyBar.cs | Score: 153 | Строк: 126 | Методы: [Update] | if: 9 | циклы: 0
+     Тяжелые вызовы: нет
+ 76. Wings.cs | Score: 140 | Строк: 94 | Методы: [Update] | if: 7 | циклы: 5
+     Тяжелые вызовы: нет
+ 77. CameraMenu.cs | Score: 122 | Строк: 28 | Методы: [Update] | if: 3 | циклы: 0
+     Тяжелые вызовы: GetComponent x4, Camera.main x1
+ 78. KickHatch.cs | Score: 121 | Строк: 56 | Методы: [FixedUpdate] | if: 5 | циклы: 1
+     Тяжелые вызовы: GetComponent x3
+ 79. CounterShop.cs | Score: 110 | Строк: 85 | Методы: [Update] | if: 5 | циклы: 2
+     Тяжелые вызовы: нет
+ 80. HideFix.cs | Score: 104 | Строк: 77 | Методы: [Update] | if: 9 | циклы: 0
+     Тяжелые вызовы: нет
+ 81. EnemyFootstep.cs | Score: 101 | Строк: 71 | Методы: [Update] | if: 10 | циклы: 0
+     Тяжелые вызовы: нет
+ 82. TVHandler.cs | Score: 100 | Строк: 38 | Методы: [Update] | if: 4 | циклы: 0
+     Тяжелые вызовы: GameObject.Find x1, GetComponent x1
+ 83. EndSceneHolidays.cs | Score: 96 | Строк: 30 | Методы: [Update] | if: 2 | циклы: 1
+     Тяжелые вызовы: GetComponent x1, PlayerPrefs x2
+ 84. Skull.cs | Score: 94 | Строк: 64 | Методы: [Update] | if: 5 | циклы: 0
+     Тяжелые вызовы: GetComponent x1
+ 85. HidingCamera.cs | Score: 93 | Строк: 61 | Методы: [Update] | if: 4 | циклы: 0
+     Тяжелые вызовы: PlayerPrefs x1
+ 86. QueerEnergy.cs | Score: 92 | Строк: 68 | Методы: [Update] | if: 8 | циклы: 0
+     Тяжелые вызовы: нет
+ 87. Traveler.cs | Score: 92 | Строк: 83 | Методы: [Update] | if: 3 | циклы: 0
+     Тяжелые вызовы: нет
+ 88. FallZeroCheck.cs | Score: 90 | Строк: 54 | Методы: [Update] | if: 7 | циклы: 0
+     Тяжелые вызовы: GetComponent x1
+ 89. SnowManLogic.cs | Score: 90 | Строк: 69 | Методы: [Update] | if: 7 | циклы: 0
+     Тяжелые вызовы: нет
+ 90. WebLogic.cs | Score: 88 | Строк: 32 | Методы: [Update] | if: 2 | циклы: 0
+     Тяжелые вызовы: GameObject.Find x1, GetComponent x1
+ 91. SpiderWall.cs | Score: 85 | Строк: 73 | Методы: [Update] | if: 4 | циклы: 0
+     Тяжелые вызовы: нет
+ 92. UndeadBunny.cs | Score: 83 | Строк: 59 | Методы: [Update] | if: 3 | циклы: 0
+     Тяжелые вызовы: GetComponent x1
+ 93. RainbowGlowCheck.cs | Score: 82 | Строк: 38 | Методы: [Update] | if: 3 | циклы: 0
+     Тяжелые вызовы: GetComponent x1, PlayerPrefs x1
+ 94. CounterPro.cs | Score: 80 | Строк: 68 | Методы: [Update] | if: 4 | циклы: 0
+     Тяжелые вызовы: нет
+ 95. TMPro\Examples\CameraController.cs | Score: 80 | Строк: 80 | Методы: [LateUpdate] | if: 0 | циклы: 0
+     Тяжелые вызовы: нет
+ 96. Texture_Changing.cs | Score: 78 | Строк: 32 | Методы: [Update] | if: 2 | циклы: 0
+     Тяжелые вызовы: PlayerPrefs x2
+ 97. TMPro\Examples\TMP_TextSelector_B.cs | Score: 76 | Строк: 76 | Методы: [LateUpdate] | if: 0 | циклы: 0
+     Тяжелые вызовы: нет
+ 98. HollowTraps.cs | Score: 67 | Строк: 48 | Методы: [Update] | if: 3 | циклы: 2
+     Тяжелые вызовы: нет
+ 99. Present.cs | Score: 65 | Строк: 41 | Методы: [Update] | if: 3 | циклы: 0
+     Тяжелые вызовы: GetComponent x1
+100. Water.cs | Score: 65 | Строк: 47 | Методы: [Update] | if: 6 | циклы: 0
+     Тяжелые вызовы: нет
+101. GameInputManager.cs | Score: 64 | Строк: 52 | Методы: [Update] | if: 4 | циклы: 0
+     Тяжелые вызовы: нет
+102. SaunaDeath.cs | Score: 60 | Строк: 48 | Методы: [Update] | if: 4 | циклы: 0
+     Тяжелые вызовы: нет
+103. SelfDestructGlow.cs | Score: 59 | Строк: 32 | Методы: [Update] | if: 4 | циклы: 0
+     Тяжелые вызовы: GetComponent x1
+104. PushSecretDoorTrigger.cs | Score: 55 | Строк: 46 | Методы: [Update] | if: 3 | циклы: 0
+     Тяжелые вызовы: нет
+105. TMPro\Examples\TMP_FrameRateCounter.cs | Score: 51 | Строк: 51 | Методы: [Update] | if: 0 | циклы: 0
+     Тяжелые вызовы: нет
+106. TMPro\Examples\TMP_UiFrameRateCounter.cs | Score: 49 | Строк: 49 | Методы: [Update] | if: 0 | циклы: 0
+     Тяжелые вызовы: нет
+107. AttachToConstrainedParent.cs | Score: 43 | Строк: 32 | Методы: [LateUpdate] | if: 2 | циклы: 1
+     Тяжелые вызовы: нет
+108. TMPro\Examples\ObjectSpin.cs | Score: 42 | Строк: 42 | Методы: [Update] | if: 0 | циклы: 0
+     Тяжелые вызовы: нет
+109. NavAgentDrop.cs | Score: 36 | Строк: 30 | Методы: [Update] | if: 2 | циклы: 0
+     Тяжелые вызовы: нет
+110. TMPro\Examples\TMP_TextSelector_A.cs | Score: 36 | Строк: 36 | Методы: [LateUpdate] | if: 0 | циклы: 0
+     Тяжелые вызовы: нет
+111. MomAlign.cs | Score: 34 | Строк: 28 | Методы: [Update] | if: 2 | циклы: 0
+     Тяжелые вызовы: нет
+112. ICSB.cs | Score: 32 | Строк: 23 | Методы: [Update] | if: 3 | циклы: 0
+     Тяжелые вызовы: нет
+113. TextManager.cs | Score: 31 | Строк: 28 | Методы: [Update] | if: 1 | циклы: 0
+     Тяжелые вызовы: нет
+114. TMPro\Examples\TMP_ExampleScript_01.cs | Score: 31 | Строк: 31 | Методы: [Update] | if: 0 | циклы: 0
+     Тяжелые вызовы: нет
+115. HoverTextActivato.cs | Score: 29 | Строк: 26 | Методы: [Update] | if: 1 | циклы: 0
+     Тяжелые вызовы: нет
+116. AQUAS_Lite\AQUAS_Lite_CamNav.cs | Score: 29 | Строк: 29 | Методы: [Update] | if: 0 | циклы: 0
+     Тяжелые вызовы: нет
+117. SmokeAmmo.cs | Score: 26 | Строк: 23 | Методы: [Update] | if: 1 | циклы: 0
+     Тяжелые вызовы: нет
+118. SlendrinaMenu.cs | Score: 24 | Строк: 21 | Методы: [Update] | if: 1 | циклы: 0
+     Тяжелые вызовы: нет
+119. FSP_ContinuousRotation.cs | Score: 23 | Строк: 20 | Методы: [Update] | if: 1 | циклы: 0
+     Тяжелые вызовы: нет
+120. GrandpaWalkCar.cs | Score: 21 | Строк: 21 | Методы: [Update] | if: 0 | циклы: 0
+     Тяжелые вызовы: нет
+121. GroundFollower.cs | Score: 21 | Строк: 18 | Методы: [Update] | if: 1 | циклы: 0
+     Тяжелые вызовы: нет
+122. MenuToyCapsule_RainbowColorManage.cs | Score: 21 | Строк: 18 | Методы: [Update] | if: 1 | циклы: 0
+     Тяжелые вызовы: нет
+123. TMPro\Examples\SimpleScript.cs | Score: 21 | Строк: 21 | Методы: [Update] | if: 0 | циклы: 0
+     Тяжелые вызовы: нет
+124. FollowHand.cs | Score: 19 | Строк: 19 | Методы: [LateUpdate] | if: 0 | циклы: 0
+     Тяжелые вызовы: нет
+125. SoundSelfDestruct.cs | Score: 18 | Строк: 15 | Методы: [Update] | if: 1 | циклы: 0
+     Тяжелые вызовы: нет
+126. ArrowDisableUI.cs | Score: 13 | Строк: 13 | Методы: [Update] | if: 0 | циклы: 0
+     Тяжелые вызовы: нет
